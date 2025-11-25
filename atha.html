@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback Form</title>
+  <style>
+    body {
+      background: #f4f6fb;
+      font-family: Arial, sans-serif;
+    }
+    .feedback-form {
+      background: #fff;
+      padding: 24px;
+      margin: 40px auto;
+      max-width: 350px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.09);
+    }
+    .feedback-form h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .feedback-form label {
+      display: block;
+      margin-bottom: 8px;
+      margin-top: 12px;
+      font-weight: 500;
+    }
+    .feedback-form input,
+    .feedback-form textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      border: 1px solid #ccd5e0;
+      border-radius: 3px;
+      box-sizing: border-box;
+      font-size: 15px;
+    }
+    .feedback-form textarea {
+      resize: vertical;
+      min-height: 70px;
+    }
+    .feedback-form button {
+      width: 100%;
+      background: #5264ae;
+      color: #fff;
+      padding: 10px 0;
+      margin-top: 18px;
+      border: none;
+      border-radius: 3px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .feedback-form button:hover {
+      background: #36428a;
+    }
+  </style>
+</head>
+<body>
+  <form class="feedback-form">
+    <h2>Feedback</h2>
+    <label for="name">Your Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name">
+
+    <label for="email">Your Email</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email">
+
+    <label for="message">Your Feedback</label>
+    <textarea id="message" name="message" placeholder="Type your feedback..."></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
